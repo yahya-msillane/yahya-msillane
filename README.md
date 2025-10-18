@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hey there, I'm [Yahya Msillane] 👋
 
-<!--
-**yahya-msillane/yahya-msillane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack Web Developer · Cybersecurity Student · Coffee Lover ☕**
 
-Here are some ideas to get you started:
+💼 **Current:** cs student at [Emsi](https://emsi.ma/))
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=yousefdergham&style=for-the-badge" alt="Profile Views"/>
+</p>
+
+## 🚀 About Me
+
+<img align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif" width="200" alt="Coding GIF"/>
+
+I’m a Computer Science student specializing in Cybersecurity. <br/>
+Skilled in JavaScript, Python, PHP, MySQL, C++, and Java. <br/>
+Passionate about building secure, efficient systems and continuously learning to stay ahead in the ever-evolving tech landscape.
+
+
+
+
+<br clear="right"/>
+
+## 🔧 My Tech Stack
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=fff)
+![PHP](https://img.shields.io/badge/php-%23777BB4.svg?&logo=php&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+
+
+
+## 🔗 Connect with Me
+
+<div align="center">
+  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/yahyamsillane)
+
+</div>
